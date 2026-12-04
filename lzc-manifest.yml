@@ -9,7 +9,7 @@ application:
       backend: http://cacao:80/
 services:
   cacao:
-    # upstream: lanthora/cacao:latest@sha256:43c7cc40fe165c44aaa82331ee122b591115502f7bfe546bc7c830a2897b8756
-    image: registry.lazycat.cloud/czyt/lanthora/cacao:92332e5c1f21f0f2
+    # upstream: lanthora/cacao:latest@sha256:84a137930566a568b1b6914236cc1b2d593b9f3a7719d66740abfc2011db6e94
+    image: registry.lazycat.cloud/czyt/lanthora/cacao:ac3841db4d9c37dc
     binds:
       - /lzcapp/var/data:/var/lib/cacao
